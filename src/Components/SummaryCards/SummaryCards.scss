@@ -1,0 +1,49 @@
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  .summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+
+    p {
+      color: #858b9e;
+      margin: 15px 0 8px;
+    }
+
+    h3 {
+      font-size: 27px;
+      font-weight: 700;
+    }
+
+    small {
+      color: #858b9e;
+    }
+  }
+
+  .card-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+
+    &.purple {
+      background: #eeeaff;
+      color: #7557e8;
+    }
+
+    &.green {
+      background: #e2f8ed;
+      color: #19a66a;
+    }
+
+    &.red {
+      background: #ffe9e9;
+      color: #e65353;
+    }
+  }
+}

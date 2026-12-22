@@ -1,0 +1,44 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f6fa;
+
+  .dashboard-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: column;
+
+    .sidebar {
+      width: 100%;
+      min-height: auto;
+
+      nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .logout {
+        margin-top: 20px;
+      }
+    }
+
+    .dashboard-content {
+      padding: 15px;
+    }
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

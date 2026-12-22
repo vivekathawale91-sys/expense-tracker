@@ -1,0 +1,154 @@
+
+.profile-page {
+  width: 100%;
+
+  .profile-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+
+    h2 {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    p {
+      color: #858b9e;
+      margin-top: 5px;
+    }
+  }
+
+  .edit-btn,
+  .save-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #7557e8;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .profile-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+  }
+
+  .profile-banner {
+    height: 140px;
+    background: linear-gradient(
+      120deg,
+      #7557e8,
+      #a99aff
+    );
+  }
+
+  .profile-user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 30px;
+    margin-top: -45px;
+    position: relative;
+  }
+
+  .profile-image {
+    position: relative;
+
+    img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: cover;
+    }
+
+    span {
+      position: absolute;
+      right: 3px;
+      bottom: 10px;
+      background: #7557e8;
+      color: white;
+      padding: 6px;
+      border-radius: 50%;
+    }
+  }
+
+  .profile-user-info {
+    margin-top: 35px;
+
+    h3 {
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    p {
+      color: #858b9e;
+    }
+  }
+
+  .profile-details {
+    padding: 35px 30px;
+
+    h3 {
+      font-size: 19px;
+      margin-bottom: 25px;
+    }
+  }
+
+  .profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .profile-field {
+    label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: #858b9e;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-weight: 600;
+      padding: 10px 0;
+    }
+
+    input {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #ddd;
+      border-radius: 7px;
+      outline: none;
+
+      &:focus {
+        border-color: #7557e8;
+      }
+    }
+  }
+
+  .save-btn {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-page {
+    .profile-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .profile-heading {
+      align-items: flex-start;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+  }
+}

@@ -1,0 +1,14 @@
+@use './variables' as *;
+
+body {
+  font-family: $font-family;
+  background-color: transparent;
+  margin: 0;
+}
+
+.custom-button {
+  background-color: $primary-color;
+  border-radius: $border-radius;
+  color: white;
+  padding: 10px 20px;
+}
